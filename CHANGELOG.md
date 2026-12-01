@@ -3,5 +3,6 @@
 Every released version, newest first. Each entry is tagged at the commit
 that records it, so the dates here and on the Tags page are the real
 release dates.
+- **v1.1.1** - 2026-12-01 - v1.1.1 — The Chairman
 - **v1.1.0** - 2026-11-30 - v1.1.0 — The Chairman
 
