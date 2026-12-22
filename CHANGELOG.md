@@ -3,6 +3,7 @@
 Every released version, newest first. Each entry is tagged at the commit
 that records it, so the dates here and on the Tags page are the real
 release dates.
+- **v1.6.4** - 2026-12-22 - The Chairman 1.6.4
 - **v1.6.3** - 2026-12-21 - The Chairman 1.6.3
 - **v1.6.1** - 2026-12-19 - The Chairman 1.6.1
 - **v1.6.0** - 2026-12-19 - The Chairman 1.6.0
